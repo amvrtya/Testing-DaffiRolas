@@ -25,3 +25,17 @@
 | **Actual Result** | system rejected saving the item, displayed error notification `'Tax Name contains disalllowed character.'`, executed no script poup, and left the Items table empty (`no item to display`). |
 | **Status** | Pass | 
 | **Timestamps** | 16/12/2026 20:57 |
+
+## Blackbox 10
+
+| Attribute | Description
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-A1-10' |
+| **Test Scenario** | Verify  form validation when mandatory fields are filled with whitespace only |
+| **UI Target** | 'Customer Module (`/customer`) - New Customer Modal (`First Name` $ `Last Name` field)' |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Customer' modal. |
+| **Test Step** | 1. Navigate to the `/customer` module and click the **new customer** button. <br>2. Check the **Registration Consent** checkbox and enter only spaces (e.g., `"     "`) into the mandatory **First Name** & **Last Name** fields. <br>3. Click the **Submit** button and observe the validation response the Customer table. |
+| **Expected Result** | 'System trims leading/trailing whitespace, detects the mandatory fields as empty, blocks from submission, and display a required field validation error message.' |
+| **Actual Result** | system accepted the form submission, displayed succes toast `'You have successfully added customer'`,  and added a customer record with blank/whitespace0only first Name and Last Name values in the Customer table. |
+| **Status** | Fail | 
+| **Timestamps** | 16/12/2026 21:19 |
