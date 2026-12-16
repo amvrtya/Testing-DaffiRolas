@@ -21,3 +21,15 @@
 | **Actual Result** | Form submission was prevented, no new data was inserted into the database, and red validation messages appeared below First Name and Last Name fields |
 | **Status** | PASS |
 | **Timestamp** | 2026-12-16 21:34 WIB |
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-05' |
+| **Test Scenario** | Attempt to add a new customer record with one required field left blank |
+| **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form |
+| **Test Step** | 1. Open the 'New Customer' modal form.<br>2. Fill in First Name: 'Andi' and Email: 'davidfarrel@gmail.com', while leaving Last Name (required field) empty.<br>3. Click the 'Submit' button. |
+| **Expected Result** | Form submission is rejected, no INSERT query is executed, and the empty required field (Last Name) is highlighted in red with the message 'Last Name is a required field' |
+| **Actual Result** | System blocked the form submission and highlighted the Last Name field in red with the validation error 'Last Name is a required field' |
+| **Status** | PASS |
+| **Timestamp** | 2026-12-16 21:45 WIB |
