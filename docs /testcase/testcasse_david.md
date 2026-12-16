@@ -48,7 +48,7 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-07' |
+| **Test Case ID** | 'TC-BB-A2-07' |
 | **Test Scenario** | Validate numeric input in text fields and alphabetic input in numeric fields |
 | **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form |
