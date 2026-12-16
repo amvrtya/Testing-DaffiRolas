@@ -31,11 +31,11 @@
 | Attribute | Description |
 | :-- | :-- |
 | **Test Case ID** | 'TC-BB-A1-03' |
-| **Test Scenario** |  |
-| **UI Target** |  |
-| **Precondition** |  |
-| **Test Step** |  |
-| **Expected Result** |  |
+| **Test Scenario** | Verify adding new customer with valid required fields succeeds |
+| **UI Target** | Customers Module ('/customers') - New Customer Modal Form |
+| **Precondition** | User is on the '/customers' page of the web application |
+| **Test Step** | 1. Click **New Customer** button at the top right.<br>2. Fill in valid **First Name**, **Last Name**, **Email**, and **Phone Number**.<br>3. Click **Submit**. |
+| **Expected Result** | Modal closes, a scucess notification appears, and the newly created customer appears in the customer table |
 | **Actual Result** |  |
 | **Status** |  |
 | **Timestamp** | 2026-12-16  WIB |
@@ -45,11 +45,11 @@
 | Attribute | Description |
 | :-- | :-- |
 | **Test Case ID** | 'TC-BB-A1-04' |
-| **Test Scenario** |  |
-| **UI Target** |  |
-| **Precondition** |  |
-| **Test Step** |  |
-| **Expected Result** |  |
+| **Test Scenario** | Verify system rejects adding new customer when mandatory fields are left blank |
+| **UI Target** | Customer Module ('/customers') - New Customer Modal Form |
+| **Precondition** | User has opened the **New Customer** modal fomr in the web application |
+| **Test Step** | 1. Leave **First Name** and **Last Name** empty.<br>2. Click the **Submit** button. |
+| **Expected Result** | Form submission is blocked and validation error messages highlight the required fields |
 | **Actual Result** |  |
 | **Status** |  |
 | **Timestamp** | 2026-12-16  WIB |
@@ -59,11 +59,11 @@
 | Attribute | Description |
 | :-- | :-- |
 | **Test Case ID** | 'TC-BB-A1-05' |
-| **Test Scenario** |  |
-| **UI Target** |  |
-| **Precondition** |  |
-| **Test Step** |  |
-| **Expected Result** |  |
+| **Test Scenario** | Verify search filter in Customers module returns matching records or "No matching records found" |
+| **UI Target** | Customer Module ('/customers') - Search Input Box |
+| **Precondition** | User is on the '/customers' page of the web application |
+| **Test Step** | 1. Type an existing customer name in the **Search** input field above the tab;e.<br>2. Observe the filtered rows.<br>3. Clear the input and type a random non-existent string ('xyz999nonexistent'). |
+| **Expected Result** | Table dynamically filters matching customer rows for valid keywords and displays '"No matching records found"' for non-existent queries |
 | **Actual Result** |  |
 | **Status** |  |
 | **Timestamp** | 2026-12-16  WIB |
