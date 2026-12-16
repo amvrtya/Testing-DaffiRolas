@@ -2,7 +2,7 @@
 
 | Attribute | Description
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-A1-08' |
+| **Test Case ID** | 'TC-BB-A3-08' |
 | **Test Scenario** | Verify input character limit (Boundary Value) when adding new item data |
 | **UI Target** | 'Items Module (`/items`) - New Item Modal (`Item Name` & `UPC/EAN/ISBN` fields)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Item' modal. |
@@ -16,7 +16,7 @@
 
 | Attribute | Description
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-A1-09' |
+| **Test Case ID** | 'TC-BB-A3-09' |
 | **Test Scenario** | Verify handling of special characters, symbol, and basic script injection (`@#$%^&*()`, `<script>`) in input fields |
 | **UI Target** | 'Items Module (`/items`) - New Item Modal (`Item Name` field)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Item' modal. |
@@ -30,7 +30,7 @@
 
 | Attribute | Description
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-A1-10' |
+| **Test Case ID** | 'TC-BB-A3-10' |
 | **Test Scenario** | Verify form validation when mandatory fields are filled with whitespace only |
 | **UI Target** | 'Customer Module (`/customer`) - New Customer Modal (`First Name` $ `Last Name` field)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Customer' modal. |
@@ -44,7 +44,7 @@
 
 | Attribute | Description
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-A1-11' |
+| **Test Case ID** | 'TC-BB-A3-11' |
 | **Test Scenario** | Verify duplicate data rejection for unique fields (`Email` on Customer) |
 | **UI Target** | 'Customer Module (`/customer`) - New/Update Customer Modal (`Email` field)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and at least one customer record with a specific email (`budi.santoso@test.com`) already exist in the system. |
@@ -54,4 +54,16 @@
 | **Status** | Pass | 
 | **Timestamps** | 16/12/2026 21:44 |
 
+## Blackbox 12
 
+| Attribute | Description
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-A3-12' |
+| **Test Scenario** | Verify cancelling/closing the add-data modal discard unsaves input |
+| **UI Target** | 'Customer Module (`/customer`) - New Customer Modal (Close/Cancel input)' |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Customer' modal. |
+| **Test Step** | 1. Navigate to the `/customer` module and click the **New Customer** button. <br>2. Enter sample input into the form (e.g., **First Name** set to `yanto`) without clicking **submit**. <br>3. Close/dismiss the modal to cancel the operation, the search for `yanto` in the customer table search box. |
+| **Expected Result** | 'System close the modal cleanly, discards unsaved input data, does not add new record to the Customer table' |
+| **Actual Result** | Modal closed without saving the record, and searching for `yanto` in the Customer table displayed `'There are no people to display.'` |
+| **Status** | Pass | 
+| **Timestamps** | 16/12/2026 22:18 |
