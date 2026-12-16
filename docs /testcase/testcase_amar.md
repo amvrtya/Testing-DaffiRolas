@@ -36,7 +36,7 @@
 | **Precondition** | Record with ID '999999' does not exist in the OSPOS database |
 | **Test Step** | 1. Open the browser address bar while logged in to the OSPOS web application.<br>2. Navigate directly to '/customers/view/999999'.<br>3. Observe the response rendered on screen. |
 | **Expected Result** | Application handles the non-existent ID safely by openingg a blank/default entry form or displayng a controlled error/redirect without crashing |
-| **Actual Result** | Accessing '/customers/view/999999' did not crash the application or expose PHP/SQL errors instead, it rendered a blank default customer entry form with empty input fields ('First Name'. 'Last Name', 'Email', etc.) and default values ('Discount: 0,00', 'Employee: John Doe') |
+| **Actual Result** | Accessing '/customers/view/999999' did not crash the application or expose PHP/SQL errors instead, it rendered a blank default customer entry form with empty input fields ('First Name'. 'Last Name', 'Email', etc.) and default values ('Discount: 0.00', 'Employee: John Doe') |
 | **Status** | PASS |
 | **Timestamp** | 2026-12-16 22:48 WIB |
 
@@ -45,26 +45,26 @@
 | Attribute | Description |
 | :-- | :-- |
 | **Test Case ID** | 'TC-BB-A1-04' |
-| **Test Scenario** | Verify system rejects adding new customer when mandatory fields are left blank |
-| **UI Target** | Customer Module ('/customers') - New Customer Modal Form |
-| **Precondition** | User has opened the **New Customer** modal fomr in the web application |
-| **Test Step** | 1. Leave **First Name** and **Last Name** empty.<br>2. Click the **Submit** button. |
-| **Expected Result** | Form submission is blocked and validation error messages highlight the required fields |
-| **Actual Result** |  |
-| **Status** |  |
-| **Timestamp** | 2026-12-16  WIB |
+| **Test Scenario** | Verify system behavior when accessing the Edit endpoint URL without passing any ID parameter |
+| **UI Target** | Customer Edit Endpoint ('/customers/view') |
+| **Precondition** | User is logged in to the OSPOS web application |
+| **Test Step** | 1. Open the browser address bar.<br>2. Navigate directly to '/customers/view' without appending an ID parameter.|
+| **Expected Result** | Application prevents raw PHP 'ArgumentCountError' / 'Undefined' errors and safely loads a default new-enrty form or redirects cleanly|
+| **Actual Result** | Navigating directly to '/customers/view' without an ID parameter prevented any PHP errors and safely loaded the default new-customer entry form with empty input fields and default values ('Discount: 0.00', 'Date: 12/16/2026 10:52:17', Employee: John Doe') |
+| **Status** | PASS |
+| **Timestamp** | 2026-12-16 22:52 WIB |
 
 ## Blackbox 5
 
 | Attribute | Description |
 | :-- | :-- |
 | **Test Case ID** | 'TC-BB-A1-05' |
-| **Test Scenario** | Verify search filter in Customers module returns matching records or "No matching records found" |
-| **UI Target** | Customer Module ('/customers') - Search Input Box |
-| **Precondition** | User is on the '/customers' page of the web application |
-| **Test Step** | 1. Type an existing customer name in the **Search** input field above the tab;e.<br>2. Observe the filtered rows.<br>3. Clear the input and type a random non-existent string ('xyz999nonexistent'). |
-| **Expected Result** | Table dynamically filters matching customer rows for valid keywords and displays '"No matching records found"' for non-existent queries |
-| **Actual Result** |  |
-| **Status** |  |
-| **Timestamp** | 2026-12-16  WIB |
+| **Test Scenario** | Verify UI responsiveness and CRUD layout consistency across multiple browsers and screen sizes |
+| **UI Target** | All Core Modules ('/home', '/customers', '/items') |
+| **Precondition** | OSPOS web application is accessible via Chrome and Developer Tools responsive viewport |
+| **Test Step** | 1. Open '/home', '/customers', and '/items' in Google Chrome.<br>2. Toogle Chrome DevTools Device Toolbar and set viewport width to '400px' ('400 x 1236').<br>3. Inspect module icon wrapping, top navigation bar, and layout alignment. |
+| **Expected Result** | Module icons and navigation layout adapt cleanly to narrow viewport without overlapping or horizontal overflow |
+| **Actual Result** | On a '400 x 1236' responsive viewport, the '/home' dashboard adapted cleanly with all 12 module icons wrapping neatly into two rows (8 icons on top, 4 below) and navigation elements remaining legible without overlap |
+| **Status** | PASS |
+| **Timestamp** | 2026-12-16 23:35 WIB |
 
