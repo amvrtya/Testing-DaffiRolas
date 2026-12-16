@@ -33,3 +33,15 @@
 | **Actual Result** | System blocked the form submission and highlighted the Last Name field in red with the validation error 'Last Name is a required field' |
 | **Status** | PASS |
 | **Timestamp** | 2026-12-16 21:45 WIB |
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-06' |
+| **Test Scenario** | Validate invalid Email format input on customer creation form |
+| **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form |
+| **Test Step** | 1. Open the 'New Customer' modal form.<br>2. Fill in First Name: 'David', Last Name: 'Farrel', and enter an invalid email format without '@' or domain (e.g., 'david.farrel.com').<br>3. Click the 'Submit' button. |
+| **Expected Result** | Form submission is blocked, no INSERT query is executed, and a validation error message ('Please enter a valid email address') appears under the Email field |
+| **Actual Result** | Form submission failed and displayed the validation message 'Please enter a valid email address' below the Email input field |
+| **Status** | PASS |
+| **Timestamp** | 2026-12-16 22:10 WIB |
