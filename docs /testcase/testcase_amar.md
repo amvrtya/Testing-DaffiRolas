@@ -23,7 +23,48 @@
 | **Test Step** | 1. Click the **Customers** icon on the '/home' dashboard. <br>2. Wait for the customer table to load.<br>3. verify columns (ID, Last Name, First Name, Email, Phone Number, Total Spent) and action icons are visible. |
 | **Expected Result** | Customers page loads and displays existing customer records accurately in a structured table |
 | **Actual Result** |  |
-| **Status** | PASS |
-| **Timestamp** | 2026-12-16 19:00 WIB |
+| **Status** |  |
+| **Timestamp** | 2026-12-16  WIB |
 
+## Blackbox 3
+
+| Attribute | Description |
+| :-- | :-- |
+| **Test Case ID** | 'TC-BB-A1-03' |
+| **Test Scenario** |  |
+| **UI Target** |  |
+| **Precondition** |  |
+| **Test Step** |  |
+| **Expected Result** |  |
+| **Actual Result** |  |
+| **Status** |  |
+| **Timestamp** | 2026-12-16  WIB |
+
+## Blackbox 4
+
+| Attribute | Description |
+| :-- | :-- |
+| **Test Case ID** | 'TC-BB-A1-04' |
+| **Test Scenario** |  |
+| **UI Target** |  |
+| **Precondition** |  |
+| **Test Step** |  |
+| **Expected Result** |  |
+| **Actual Result** |  |
+| **Status** |  |
+| **Timestamp** | 2026-12-16  WIB |
+
+## Blackbox 5
+
+| Attribute | Description |
+| :-- | :-- |
+| **Test Case ID** | 'TC-BB-A1-05' |
+| **Test Scenario** |  |
+| **UI Target** |  |
+| **Precondition** |  |
+| **Test Step** |  |
+| **Expected Result** |  |
+| **Actual Result** |  |
+| **Status** |  |
+| **Timestamp** | 2026-12-16  WIB |
 
