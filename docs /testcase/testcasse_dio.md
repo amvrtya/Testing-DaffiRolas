@@ -11,3 +11,17 @@
 | **Actual Result** | system rejected saving the item, displayed error notification `'Tax Name contains disalllowed character.'`, and left the Items table empty without saving the record. |
 | **Status** | Pass | 
 | **Timestamps** | 16/12/2026 20:13 |
+
+## Blackbox 9
+
+| Attribute | Description
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-A1-09' |
+| **Test Scenario** | Verify handling of special characters, symbol, and basic script injection (`@#$%^&*()`, `<script>`) in input fields |
+| **UI Target** | 'Items Module (`/items`) - New Item Modal (`Item Name` field)' |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Item' modal. |
+| **Test Step** | 1. Navigate to the `/items` module and click the **new item** button. <br>2. Input special character and basic XSS payload (`Produk Test @#$%^&*() <sccript>alert<'XSS')</script>`) into the **Item Name** field. <br>3. Fill in other mandatory fields (Category, Wholesale Price, Retail Price, Quantity stock, Receiving Quantity, Reorder Level) with valid data. <br>4. Click the **Submit** button and observe the UI and items table. |
+| **Expected Result** | 'System sanitizes or escapes special character properly or reject invalid/unsafe input safely; data is not executed as script (no alert popup) and does not break the UI or database.' |
+| **Actual Result** | system rejected saving the item, displayed error notification `'Tax Name contains disalllowed character.'`, executed no script poup, and left the Items table empty (`no item to display`). |
+| **Status** | Pass | 
+| **Timestamps** | 16/12/2026 20:57 |
