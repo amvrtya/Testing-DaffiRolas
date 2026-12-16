@@ -33,12 +33,12 @@
 | **Test Case ID** | 'TC-BB-A1-03' |
 | **Test Scenario** | Verify system behavior when accessing the Edit modal/endpoint with a non-existent record ID |
 | **UI Target** | Customers Edit Endpoint ('/customers/view/999999') |
-| **Precondition** | User is on the '/customers' page of the web application |
-| **Test Step** | 1. Click **New Customer** button at the top right.<br>2. Fill in valid **First Name**, **Last Name**, **Email**, and **Phone Number**.<br>3. Click **Submit**. |
-| **Expected Result** | Modal closes, a scucess notification appears, and the newly created customer appears in the customer table |
-| **Actual Result** |  |
-| **Status** |  |
-| **Timestamp** | 2026-12-16  WIB |
+| **Precondition** | Record with ID '999999' does not exist in the OSPOS database |
+| **Test Step** | 1. Open the browser address bar while logged in to the OSPOS web application.<br>2. Navigate directly to '/customers/view/999999'.<br>3. Observe the response rendered on screen. |
+| **Expected Result** | Application handles the non-existent ID safely by openingg a blank/default entry form or displayng a controlled error/redirect without crashing |
+| **Actual Result** | Accessing '/customers/view/999999' did not crash the application or expose PHP/SQL errors instead, it rendered a blank default customer entry form with empty input fields ('First Name'. 'Last Name', 'Email', etc.) and default values ('Discount: 0,00', 'Employee: John Doe') |
+| **Status** | PASS |
+| **Timestamp** | 2026-12-16 22:48 WIB |
 
 ## Blackbox 4
 
