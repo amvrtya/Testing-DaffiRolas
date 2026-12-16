@@ -9,3 +9,15 @@
 | **Actual Result** | Modal closed automatically, green toast notification 'You have successfully added Customer David Farrel' appeared, and the new customer record was successfully saved and displayed in the customer table |
 | **Status** | PASS |
 | **Timestamp** | 2026-12-16 20:58 WIB |
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-04' |
+| **Test Scenario** | Attempt to add a new customer record by leaving all input fields blank |
+| **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form with all fields empty |
+| **Test Step** | 1. Open the 'New Customer' modal form.<br>2. Leave all input fields (First Name, Last Name, Email, Phone Number, Address, etc.) completely blank.<br>3. Click the 'Submit' button. |
+| **Expected Result** | Form submission is blocked, no INSERT query is executed, and red validation error messages appear under required fields ('First Name is a required field' and 'Last Name is a required field') |
+| **Actual Result** | Form submission was prevented, no new data was inserted into the database, and red validation messages appeared below First Name and Last Name fields |
+| **Status** | PASS |
+| **Timestamp** | 2026-12-16 21:34 WIB |
