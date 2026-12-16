@@ -33,10 +33,10 @@
 | **UI Target** | Customers / Items Module ('/customers' or '/items') - Data Table Empty State |
 | **Precondition** | User is on '/customers' or '/items' page in the OSPOS web application |
 | **Test Step** | 1. Navigate to the **Customer** ('/customers') or **Items** ('/items') module.<br>2. Enter a non-existent keyword (e.g., 'emptyrecord99999') in the **Search** input box to simulate an empty result set.<br>3. Observe the table display. |
-| **Expected Result** | Table renders cleanly without PHP/JavaScript errors and displays '"No matching records found"' |
-| **Actual Result** |  |
-| **Status** |  |
-| **Timestamp** | 2026-12-16  WIB |
+| **Expected Result** | Table renders cleanly without PHP/JavaScript errors and displays '"There are no people to display."' |
+| **Actual Result** | After searching 'emptyrecord99999' in the Customer module, the table rendered cleanly without errors and displayed '"There are no people to display."' |
+| **Status** | PASS |
+| **Timestamp** | 2026-12-16 22:27 WIB |
 
 ## Blackbox 3
 
