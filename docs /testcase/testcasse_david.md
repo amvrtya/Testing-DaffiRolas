@@ -1,6 +1,6 @@
 | Attribute | Description |
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-03' |
+| **Test Case ID** | 'TC-BB-A2-03' |
 | **Test Scenario** | Add new customer record with complete and valid input data |
 | **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form |
@@ -12,7 +12,7 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-04' |
+| **Test Case ID** | 'TC-BB-A2-04' |
 | **Test Scenario** | Attempt to add a new customer record by leaving all input fields blank |
 | **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form with all fields empty |
