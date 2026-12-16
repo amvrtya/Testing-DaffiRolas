@@ -17,18 +17,6 @@
 | Attribute | Description |
 | :-- | :-- |
 | **Test Case ID** | 'TC-BB-A1-02' |
-| **Test Scenario** | Verify Customers list table displays existing customer records properly |
-| **UI Target** | Customers Module ('/customers') - Customer Data Table |
-| **Precondition** | User is on '/home' and at least one customer record exists in the web application database |
-| **Test Step** | 1. Click the **Customers** icon on the '/home' dashboard. <br>2. Wait for the customer table to load.<br>3. verify columns (ID, Last Name, First Name, Email, Phone Number, Total Spent) and action icons are visible. |
-| **Expected Result** | Customers page loads and displays existing customer records accurately in a structured table |
-| **Actual Result** |  |
-| **Status** |  |
-| **Timestamp** | 2026-12-16  WIB |
-
-| Attribute | Description |
-| :-- | :-- |
-| **Test Case ID** | 'TC-BB-A1-02' |
 | **Test Scenario** | Verify table displays an empty state message gracefully when no matching record exist |
 | **UI Target** | Customers / Items Module ('/customers' or '/items') - Data Table Empty State |
 | **Precondition** | User is on '/customers' or '/items' page in the OSPOS web application |
@@ -43,8 +31,8 @@
 | Attribute | Description |
 | :-- | :-- |
 | **Test Case ID** | 'TC-BB-A1-03' |
-| **Test Scenario** | Verify adding new customer with valid required fields succeeds |
-| **UI Target** | Customers Module ('/customers') - New Customer Modal Form |
+| **Test Scenario** | Verify system behavior when accessing the Edit modal/endpoint with a non-existent record ID |
+| **UI Target** | Customers Edit Endpoint ('/customers/view/999999') |
 | **Precondition** | User is on the '/customers' page of the web application |
 | **Test Step** | 1. Click **New Customer** button at the top right.<br>2. Fill in valid **First Name**, **Last Name**, **Email**, and **Phone Number**.<br>3. Click **Submit**. |
 | **Expected Result** | Modal closes, a scucess notification appears, and the newly created customer appears in the customer table |
