@@ -24,7 +24,7 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-05' |
+| **Test Case ID** | 'TC-BB-A2-05' |
 | **Test Scenario** | Attempt to add a new customer record with one required field left blank |
 | **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form |
@@ -36,7 +36,7 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| **Test Case ID** | 'TC-BB-06' |
+| **Test Case ID** | 'TC-BB-A2-06' |
 | **Test Scenario** | Validate invalid Email format input on customer creation form |
 | **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form |
@@ -45,3 +45,15 @@
 | **Actual Result** | Form submission failed and displayed the validation message 'Please enter a valid email address' below the Email input field |
 | **Status** | PASS |
 | **Timestamp** | 2026-12-16 22:10 WIB |
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-07' |
+| **Test Scenario** | Validate numeric input in text fields and alphabetic input in numeric fields |
+| **UI Target** | Customers Module ('/customers') - New Customer Modal ('/customers/view/-1') |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and opens the New Customer modal form |
+| **Test Step** | 1. Open the 'New Customer' modal form.<br>2. Enter alphabetic characters ('abcde') into the numeric 'Discount' field, and enter numeric characters ('12345' / '67890') into the 'First Name' and 'Last Name' text fields.<br>3. Click the 'Submit' button. |
+| **Expected Result** | System rejects alphabetic input in the numeric Discount field ('Please enter a valid number') and rejects numeric-only input in name text fields |
+| **Actual Result** | System rejected alphabetic input in the numeric Discount field with 'Please enter a valid number', but accepted numeric-only characters ('12345') in the First Name and Last Name text fields due to lack of alphabetic regex validation |
+| **Status** | FAIL |
+| **Timestamp** | 2026-12-16 23:58 WIB |
