@@ -31,7 +31,7 @@
 | Attribute | Description
 | :--- | :--- |
 | **Test Case ID** | 'TC-BB-A1-10' |
-| **Test Scenario** | Verify  form validation when mandatory fields are filled with whitespace only |
+| **Test Scenario** | Verify form validation when mandatory fields are filled with whitespace only |
 | **UI Target** | 'Customer Module (`/customer`) - New Customer Modal (`First Name` $ `Last Name` field)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Customer' modal. |
 | **Test Step** | 1. Navigate to the `/customer` module and click the **new customer** button. <br>2. Check the **Registration Consent** checkbox and enter only spaces (e.g., `"     "`) into the mandatory **First Name** & **Last Name** fields. <br>3. Click the **Submit** button and observe the validation response the Customer table. |
@@ -39,3 +39,19 @@
 | **Actual Result** | system accepted the form submission, displayed succes toast `'You have successfully added customer'`,  and added a customer record with blank/whitespace0only first Name and Last Name values in the Customer table. |
 | **Status** | Fail | 
 | **Timestamps** | 16/12/2026 21:19 |
+
+## Blackbox 11
+
+| Attribute | Description
+| :--- | :--- |
+| **Test Case ID** | 'TC-BB-A1-11' |
+| **Test Scenario** | Verify duplicate data rejection for unique fields (`Email` on Customer) |
+| **UI Target** | 'Customer Module (`/customer`) - New/Update Customer Modal (`Email` field)' |
+| **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and at least one customer record with a specific email (`budi.santoso@test.com`) already exist in the system. |
+| **Test Step** | 1. Navigate to the `/customer` module and open the customer form (`New Customer`. <br>2. Check **Registration Consent**, enter valid name values (e.g., First Name: `Budi`, Last Name: `Kedua`), and enter the already-registered email address (`budi.santoso@test.com`) inot the **Email** field. <br>3. Click the **Submit** button and observe the validation message and submission state. |
+| **Expected Result** | 'System detects the duplicate unique value, blocks saving the duplicate record, and display a clear validation error message.' |
+| **Actual Result** | System rejected saving the duplicate email, highlighted the Email field with error validation, displayed `'Email Address is already present in the database'`, and kept submit disabled without adding a duplicate record. |
+| **Status** | Pass | 
+| **Timestamps** | 16/12/2026 21:44 |
+
+
