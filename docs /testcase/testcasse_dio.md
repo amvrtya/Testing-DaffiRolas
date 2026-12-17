@@ -34,7 +34,7 @@
 | **Test Scenario** | Verify form validation when mandatory fields are filled with whitespace only |
 | **UI Target** | 'Customer Module (`/customer`) - New Customer Modal (`First Name` $ `Last Name` field)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Customer' modal. |
-| **Test Step** | 1. Navigate to the `/customer` module and click the **new customer** button. <br>2. Check the **Registration Consent** checkbox and enter only spaces (e.g., `"     "`) into the mandatory **First Name** & **Last Name** fields. <br>3. Click the **Submit** button and observe the validation response the Customer table. |
+| **Test Step** | 1. Go to the **Customers** menu and click **New Customer**. <br>2. Check **Registration Consesnt**, then type only space into **First Name** and **Last Name** (e.g., hit spacebar a few times). <br>3. Click **Submit** and see if it gets rejected or still gets saved to the table. |
 | **Expected Result** | 'System trims leading/trailing whitespace, detects the mandatory fields as empty, blocks from submission, and display a required field validation error message.' |
 | **Actual Result** | system accepted the form submission, displayed succes toast `'You have successfully added customer'`,  and added a customer record with blank/whitespace0only first Name and Last Name values in the Customer table. |
 | **Status** | Fail | 
@@ -48,7 +48,7 @@
 | **Test Scenario** | Verify duplicate data rejection for unique fields (`Email` on Customer) |
 | **UI Target** | 'Customer Module (`/customer`) - New/Update Customer Modal (`Email` field)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and at least one customer record with a specific email (`budi.santoso@test.com`) already exist in the system. |
-| **Test Step** | 1. Navigate to the `/customer` module and open the customer form (`New Customer`. <br>2. Check **Registration Consent**, enter valid name values (e.g., First Name: `Budi`, Last Name: `Kedua`), and enter the already-registered email address (`budi.santoso@test.com`) inot the **Email** field. <br>3. Click the **Submit** button and observe the validation message and submission state. |
+| **Test Step** | 1. Go to the **Customers** menu and click **New Customer**. <br>2. Check **Registration Consesnt**, fill in **First Name** and **Last Name** (e.g., `Budi` and `Kedua`), and type an email that is already used. <br>3. Click **Submit** and see the result. |
 | **Expected Result** | 'System detects the duplicate unique value, blocks saving the duplicate record, and display a clear validation error message.' |
 | **Actual Result** | System rejected saving the duplicate email, highlighted the Email field with error validation, displayed `'Email Address is already present in the database'`, and kept submit disabled without adding a duplicate record. |
 | **Status** | Pass | 
