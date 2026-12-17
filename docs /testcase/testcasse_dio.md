@@ -62,7 +62,7 @@
 | **Test Scenario** | Verify cancelling/closing the add-data modal discard unsaves input |
 | **UI Target** | 'Customer Module (`/customer`) - New Customer Modal (Close/Cancel input)' |
 | **Precondition** | User is logged in to the OSPOS web application as an active staff/admin account and has opened the 'New Customer' modal. |
-| **Test Step** | 1. Navigate to the `/customer` module and click the **New Customer** button. <br>2. Enter sample input into the form (e.g., **First Name** set to `yanto`) without clicking **submit**. <br>3. Close/dismiss the modal to cancel the operation, the search for `yanto` in the customer table search box. |
+| **Test Step** | 1. Go to the **Customers** menu and click **New Customer**. <br>2. Fill in some test data in the form (e.g., set **First Name** to `yanto`), **without** clicking **Submit**. <br>3. Close the modal popup, then search `yanto` in the table search box to make sure it was not saved. |
 | **Expected Result** | 'System close the modal cleanly, discards unsaved input data, does not add new record to the Customer table' |
 | **Actual Result** | Modal closed without saving the record, and searching for `yanto` in the Customer table displayed `'There are no people to display.'` |
 | **Status** | Pass | 
